@@ -12,7 +12,9 @@ The workshop will take place at **Palais des Congrès de Paris**, [2 Place de la
 
 ### Workshop rooms
 
-Details on the workshop rooms will be announced shortly.
+- The talks are held in Room **342A**.
+- The poster sessions are held in Hall **Paris**.
+
 
 ### Getting there
 
