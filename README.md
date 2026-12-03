@@ -134,7 +134,7 @@ Agentic large language model systems are moving from conversational and coding a
 <div class="organizers" markdown="0">
   <div class="organizer-card">
     <img class="headshot" src="./assets/alex_mueller.jpg" alt="Alex Müller" />
-    <h3><a href="https://www.linkedin.com/in/alex-t-m%C3%BCller/">Alex Müller</a></h3>
+    <h3><a href="https://www.linkedin.com/in/alex-t-m%C3%BCller/">Alex Fröhlich</a></h3>
     <span class="affil">Novartis</span>
   </div>
   <div class="organizer-card">
@@ -191,7 +191,7 @@ Agentic large language model systems are moving from conversational and coding a
     <img src="./assets/sponsors/novartis.svg" alt="Novartis - Reimagining medicine together" title="Novartis - Reimagining medicine together"/>
   </div>
   <div class="contributors-logo">
-    <img src="./assets/sponsors/roche.webp" alt="Roche - Doing now what patients need next" title="Roche - Doing now what patients need next"/>
+    <img src="./assets/sponsors/genentech.png" alt="Genentech - The original biotech company" title="Genentech - The original biotech company"/>
   </div>
 </div>
 
