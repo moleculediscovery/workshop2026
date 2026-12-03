@@ -134,7 +134,7 @@ Agentic large language model systems are moving from conversational and coding a
 <div class="organizers" markdown="0">
   <div class="organizer-card">
     <img class="headshot" src="./assets/alex_mueller.jpg" alt="Alex Müller" />
-    <h3><a href="https://www.linkedin.com/in/alex-t-m%C3%BCller/">Alex Müller</a></h3>
+    <h3><a href="https://www.linkedin.com/in/alex-t-m%C3%BCller/">Alex Fröhlich</a></h3>
     <span class="affil">Novartis</span>
   </div>
   <div class="organizer-card">
