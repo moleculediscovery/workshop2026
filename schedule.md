@@ -12,8 +12,8 @@ permalink: /schedule/
 | | **Session 1 chaired by Ola Engkvist** | |
 | 8:50–9:20 | [Yanyan Lan](https://atomlab.yanyanlan.com/lanyanyan/) (online)<br><em>Tsinghua University</em> | |
 | 9:20–9:50 | [Jana Weber](https://www.linkedin.com/in/jana-marie-weber-a260081b0/)<br><em>Delft University of Technology</em> | Learning with molecular hierarchies |
-| 9:50–10:00 | Malte Franke<br><em>ETH Zurich</em> | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://openreview.net/forum?id=BxpMFkWAQk) |
-| 10:00–10:10 | Artem Tsypin<br><em>AXXX</em> | [Optimizing the Optimizer: Language Models Discover Faster Molecular Relaxation](https://openreview.net/forum?id=XVlmIA4FUo) |
+| 9:50–10:00 | Stefan Schmid<br><em>ETH Zurich</em> | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://openreview.net/forum?id=BxpMFkWAQk) |
+| 10:00–10:10 | Vladimir Deshchenya<br><em>AXXX</em> | [Optimizing the Optimizer: Language Models Discover Faster Molecular Relaxation](https://openreview.net/forum?id=XVlmIA4FUo) |
 | 10:10–11:10 |  **Poster Session 1 + Break** | |
 | | **Session 2 chaired by Marwin Segler** | |
 | 11:10–11:40 | [Francesca Grisoni](https://www.tue.nl/en/research/researchers/francesca-grisoni)<br><em>TU Eindhoven</em> | ? |
