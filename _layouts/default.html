@@ -19,6 +19,7 @@
         <p class="site-meta">A NeurIPS 2026 Workshop · Paris · Dec 13</p>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+          <a href="{{ '/schedule/' | relative_url }}"{% if page.url == '/schedule/' %} aria-current="page"{% endif %}>Schedule</a>
           <a href="{{ '/call-for-papers/' | relative_url }}"{% if page.url == '/call-for-papers/' %} aria-current="page"{% endif %}>Call for Papers</a>
           <a href="{{ '/accepted-contributions/' | relative_url }}"{% if page.url == '/accepted-contributions/' %} aria-current="page"{% endif %}>Accepted Contributions</a>
           <a href="{{ '/venue/' | relative_url }}"{% if page.url == '/venue/' %} aria-current="page"{% endif %}>Venue</a>
