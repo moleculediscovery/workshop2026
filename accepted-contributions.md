@@ -46,7 +46,6 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=G6QzeLWvdW">Curriculum Learning for Generative Flexible Docking</a></strong></td><td>379</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=nojorSPijO">How to reward invalid molecules? Objective design for molecular reward alignment</a></strong></td><td>380</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=fpAH2bNiOk">Can phenotypic activity be predicted without experimental readouts?</a></strong></td><td>381</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=Tso5fEpHL7">Integrating Molecular Dynamics and Generative Modeling for Cryptic Pocket Drug Discovery</a></strong></td><td>382</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=x3lNHhJMoc">Designing Information-Dense Synthesis to Accelerate Molecular Discovery</a></strong></td><td>383</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=NI6CRzbptd">Probing and steering biology across Boltz-1</a></strong></td><td>384</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=vx43rOUf6b">The Quagmire of Immunogenicity-Guided Antibody Design: Labels, Not Model Capacity, Are the Limit</a></strong></td><td>385</td><td></td></tr>
@@ -117,6 +116,7 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=zxXuhcTK6B">Learning Dissipative Particle Dynamics without gradient descent</a></strong></td><td>393</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=ISbtkTy2Vk">Scaling Retrieval-Based Genomic Language Models to Long Contexts</a></strong></td><td>394</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=VD6juA681Z">A Hybrid Equivariant–Scalar Message Passing Framework for Geometric Molecular Graphs</a></strong></td><td>395</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=Tso5fEpHL7">Integrating Molecular Dynamics and Generative Modeling for Cryptic Pocket Drug Discovery</a></strong></td><td>396</td><td></td></tr>
   </tbody>
 </table>
 
