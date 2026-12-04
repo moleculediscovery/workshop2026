@@ -21,7 +21,6 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=OPMh9S3Var">Talk Like a Molecular Graph: Chemical Representations for Large Language Models</a></strong></td><td>353</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=z6gArW4JQu">DiffTMC: Structure- and Property-Guided Diffusion Models for Designing Transition Metal Complexes</a></strong></td><td>354</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=znH9uVVwdx">A Multi-Agent Framework for Multimodal Polymer Structure Recognition</a></strong></td><td>355</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=VD6juA681Z">A Hybrid Equivariant–Scalar Message Passing Framework for Geometric Molecular Graphs</a></strong></td><td>356</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=f5xfaznSGv">Positive-Pair Non-Contrastive Representation Learning for TCR–pMHC Binding Specificity</a></strong></td><td>357</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=I1qdOLjzHh">Blank Infilling for Generalist Chemical Language Models</a></strong></td><td>358</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=wwwXOPQzYE">scPACE: A Personalized Autoencoder for Cell Evolution in Single-Cell Transcriptomics</a></strong></td><td>359</td><td></td></tr>
@@ -117,6 +116,7 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=QrZdMrLP5X">Heimdall: An Agentic Eye for Chemistry</a></strong></td><td>392</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=zxXuhcTK6B">Learning Dissipative Particle Dynamics without gradient descent</a></strong></td><td>393</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=ISbtkTy2Vk">Scaling Retrieval-Based Genomic Language Models to Long Contexts</a></strong></td><td>394</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=VD6juA681Z">A Hybrid Equivariant–Scalar Message Passing Framework for Geometric Molecular Graphs</a></strong></td><td>395</td><td></td></tr>
   </tbody>
 </table>
 
