@@ -91,7 +91,7 @@ Agentic large language model systems are moving from conversational and coding a
     <span class="affil">Head of the AIMLeNS lab</span>
   </div>
   <div class="organizer-card">
-    <img class="headshot" src="./assets/michael_schaarschmidt.jpeg" alt="Michael Schaarschmidt" />
+    <img class="headshot" src="./assets/michael_schaarschmidt.jpg" alt="Michael Schaarschmidt" />
     <h3><a href="https://www.michaelschaarschmidt.com/">Michael Schaarschmidt</a></h3>
     <span class="affil">Isomorphic Labs</span>
   </div>
