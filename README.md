@@ -86,9 +86,9 @@ Agentic large language model systems are moving from conversational and coding a
     <span class="affil">Microsoft Research</span>
   </div>
   <div class="organizer-card">
-    <img class="headshot" src="./assets/kevin_jablonka.jpeg" alt="Kevin Jablonka" />
-    <h3><a href="https://kjablonka.com/">Kevin Jablonka</a></h3>
-    <span class="affil">Friedrich Schiller University Jena</span>
+    <img class="headshot" src="./assets/simon_olsson.jpeg" alt="Simon Olsson" />
+    <h3><a href="https://www.chalmers.se/en/persons/simonols/">Simon Olsson</a></h3>
+    <span class="affil">Head of the AIMLeNS lab</span>
   </div>
   <div class="organizer-card">
     <img class="headshot" src="./assets/michael_schaarschmidt.jpeg" alt="Michael Schaarschmidt" />
