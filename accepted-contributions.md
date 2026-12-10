@@ -31,7 +31,7 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=B2iANcryln">From Benchmark to Bench: Can Agents Survive Real-World Drug Discovery?</a></strong></td><td>364</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=WDFx6tH1Re">Designing Ligated Nanoclusters with Flow Matching and Natural Language</a></strong></td><td>365</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=T7uqBwemI6">Sequence- and Ensemble-Aware Polymer Simulation: A Fidelity Choice for Automated Discovery</a></strong></td><td>366</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=HFfgPWkHZk">PlantMetBench: A Multimodal Knowledge Graph Benchmark for Plant Biosynthesis Prediction</a></strong></td><td>367</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=HFfgPWkHZk">PlantMetBench: A Multimodal Knowledge Graph Benchmark for Plant Biosynthesis Prediction</a></strong></td><td>367</td><td class="no-break">🖼️ <a href="./assets/posters/367_PlantMetBench_Elena_Del_Pup.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=sZTSxNyRzC">Flock: A negative-enriched protein-protein interaction dataset</a></strong></td><td>368</td><td class="no-break">🖼️ <a href="./assets/posters/43_Flock_Andrew_Potterton.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=L9fQ48s1L2">VEIL: An Agentic Framework for Target Prioritisation from In-House Knowledge Bases</a></strong></td><td>369</td><td class="no-break">🖼️ <a href="./assets/posters/46_VEIL_Enrico_Bono.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=kZqdzSJYjT">Short MD simulations coupled with a data-driven rank-aggregation score for virtual screening: ranking accuracy, activity-relevant features, and domain of applicability</a></strong></td><td>370</td><td></td></tr>
@@ -91,7 +91,7 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=JtzM3bgtt2">Ensemble-Conditioned Molecular Design</a></strong></td><td>368</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=L3qzHXrL9d">The Challenges of PROTAC Permeability Prediction</a></strong></td><td>369</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=BbTK5Wp3pU">From Biased Structural Benchmarks to Generalizable RNA–Protein Interface Prediction</a></strong></td><td>370</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=rAuJPEaCT2">Linear-time Shape Alignment with ROSHAMBO3</a></strong></td><td>371</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=rAuJPEaCT2">Linear-time Shape Alignment with ROSHAMBO3</a></strong></td><td>371</td><td class="no-break">🖼️ <a href="./assets/posters/147_Linear_Imran_Haque.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=cViMSQJiuj">Towards Agentic AI for Homogeneous Catalyst Design</a></strong></td><td>372</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=Xj1skAkc5n">PATITO: Transferable Generative Molecular Dynamics for Peptide Assembly</a></strong></td><td>373</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=MQ7JmVgubW">OncID: Sequence-Intrinsic Identification of Cancer-Emergent Small RNAs</a></strong></td><td>374</td><td></td></tr>
@@ -102,7 +102,7 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=Svzrkata1F">TAG-X: Joint Multispectral Representations for Molecular Structure Elucidation</a></strong></td><td>379</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=BwzJZ0B4qm">OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design</a></strong></td><td>380</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=RsbcW7Ob6Q">Calibrating AlphaFold confidence scores for interface quality</a></strong></td><td>381</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=NZ8Lo0qHZ3">Force sketching in MD: Can we replace multi-head committees with screening methods for faster force uncertainty compute?</a></strong></td><td>382</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=NZ8Lo0qHZ3">Force sketching in MD: Can we replace multi-head committees with screening methods for faster force uncertainty compute?</a></strong></td><td>382</td><td class="no-break">🖼️ <a href="./assets/posters/165_Force_Ian_Poon.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=SBxtTERWkl">RxnHaystack: Separating Scale from Chemical Reasoning in Reaction Corpora</a></strong></td><td>383</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=Y4wzURm2pt">Chemical Reasoning Transfers Across Familiar and Unseen Reaction Notations</a></strong></td><td>384</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=ZI4HXgUAju">Generative Language Modeling for Antibody CDR Grafting and Alignment</a></strong></td><td>385</td><td></td></tr>
@@ -111,10 +111,10 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=0pq2UlyV8E">fpsketch: low-dimensional embeddings of molecular fingerprints without inflated similarities</a></strong></td><td>388</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=CdG588kKlA">Structural Hierarchy and Geometry in Molecular Representation Learning</a></strong></td><td>389</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=kxnucBCSfv">Steerable Single-step Retrosynthesis with Mechanism-based Discrete Flow Matching and Feynman-Kac steering</a></strong></td><td>390</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=licXCh3QRs">SCAPE: Single-Cell Analysis Proficiency Exam</a></strong></td><td>391</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=licXCh3QRs">SCAPE: Single-Cell Analysis Proficiency Exam</a></strong></td><td>391</td><td class="no-break">🖼️ <a href="./assets/posters/179_SCAPE_Thomas_De_chillaz.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=QrZdMrLP5X">Heimdall: An Agentic Eye for Chemistry</a></strong></td><td>392</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=zxXuhcTK6B">Learning Dissipative Particle Dynamics without gradient descent</a></strong></td><td>393</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=ISbtkTy2Vk">Scaling Retrieval-Based Genomic Language Models to Long Contexts</a></strong></td><td>394</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=ISbtkTy2Vk">Scaling Retrieval-Based Genomic Language Models to Long Contexts</a></strong></td><td>394</td><td class="no-break">🖼️ <a href="./assets/posters/186_scaling_Panagiotis_Antoniadis.pdf" target="_blank">view poster</a></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=VD6juA681Z">A Hybrid Equivariant–Scalar Message Passing Framework for Geometric Molecular Graphs</a></strong></td><td>395</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=Tso5fEpHL7">Integrating Molecular Dynamics and Generative Modeling for Cryptic Pocket Drug Discovery</a></strong></td><td>396</td><td></td></tr>
   </tbody>
