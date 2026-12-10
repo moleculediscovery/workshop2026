@@ -192,11 +192,14 @@ section table th { padding: .5rem .6rem; }
 	margin-left: .25rem;
 	padding: 0 .75rem 0 .25rem;
 }
-.posterlink {
+
+.no-break {
 	white-space: nowrap;
-	&:hover {
-		font-weight: normal;
-		text-decoration: underline;
+	a{
+		&:hover {
+			font-weight: normal;
+			text-decoration: underline;
+		}
 	}
 }
 
