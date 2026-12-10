@@ -6,6 +6,8 @@ permalink: /schedule/
 
 ## Workshop schedule
 
+All times are in Paris time (CET).
+
 | Time | Speaker | Title |
 |---|---|---|
 | 8:45–8:50 | Organizers | Opening remarks |
