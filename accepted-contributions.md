@@ -56,8 +56,8 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=b6NjimJlcl">Multi-Objective Alignment of 3D Ligand Flow Model with Flow-GRPO</a></strong></td><td>390</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=VnFxGgsd4t">Uncertainty- and Coverage-Aware SpaceHASTEN for Mining Unenumerated Chemical Spaces</a></strong></td><td>391</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=KyCw2x5ZV6">A Unified Benchmark for Guided Protein Sequence Optimization: Latent, Edit-Based and Autoregressive Decoding</a></strong></td><td>392</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=BxpMFkWAQk">🎤 Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport</a></strong></td><td>393</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=XVlmIA4FUo">🎤 Optimizing the Optimizer: Language Models Discover Faster Molecular Relaxation</a></strong></td><td>394</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=BxpMFkWAQk"><span class="oral_presentation">🎤 oral</span> Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport</a></strong></td><td>393</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=XVlmIA4FUo"><span class="oral_presentation">🎤 oral</span> Optimizing the Optimizer: Language Models Discover Faster Molecular Relaxation</a></strong></td><td>394</td><td></td></tr>
   </tbody>
 </table>
 
@@ -67,7 +67,7 @@ permalink: /accepted-contributions/
   <thead><tr><th>Contribution</th><th>Poster board</th><th>Poster</th></tr></thead>
   <tbody>
     <tr><td><strong><a href="https://openreview.net/forum?id=sDIVKHy4Js">A Description-Derived Drug-Drug Interaction Benchmark Reveals Split-Dependent Molecular Representation Rankings</a></strong></td><td>346</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=nv6T9D5oki">🎤 CaLMBO: Candidate Selection with Language Models for Bayesian Optimization in Closed-Loop Scientific Experiment Design</a></strong></td><td>347</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=nv6T9D5oki"><span class="oral_presentation">🎤 oral</span> CaLMBO: Candidate Selection with Language Models for Bayesian Optimization in Closed-Loop Scientific Experiment Design</a></strong></td><td>347</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=bNc47SMsba">Ensemble Performance at Single-Model Cost: Offline Pseudo-Label Distillation for ADMET Prediction</a></strong></td><td>348</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=Ro91GPMCF4">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</a></strong></td><td>349</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=FIizH01Jfs">Agentic Steering of Evolutionary Search for Safe-and-Sustainable-by-Design Chemicals</a></strong></td><td>350</td><td></td></tr>
@@ -79,12 +79,12 @@ permalink: /accepted-contributions/
     <tr><td><strong><a href="https://openreview.net/forum?id=6VZCFj5zaS">scXplain: Dissecting single-cell foundation models beyond predictive performance</a></strong></td><td>356</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=nrlnxG5IOq">Can a Transformer Run Hartree-Fock? Compiling Self-Consistent Field Theory into Recurrent Transformer Weights</a></strong></td><td>357</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=6RA1r4UTXa">Multitask learning with semiempirical orbital charges enables sample-efficient MLIPs</a></strong></td><td>358</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=ixSy2jfL9K">🎤 Expert-Augmented Learning for Synthesis Route Evaluation</a></strong></td><td>359</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=ixSy2jfL9K"><span class="oral_presentation">🎤 oral</span> Expert-Augmented Learning for Synthesis Route Evaluation</a></strong></td><td>359</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=DyRQ4UIhcx">ReaXpert: Evolutionary Prompt Optimization for Factor-Level Reaction Condition Reasoning</a></strong></td><td>360</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=wkgFWaqcfD">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></strong></td><td>361</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=QMVOgAs4m9">Cross-target transfer enables small molecule binding RNA generation</a></strong></td><td>362</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=3WiNiUvxoV">HUME: High-Throughput Molecular Embeddings from Fingerprints and Descriptors</a></strong></td><td>363</td><td></td></tr>
-    <tr><td><strong><a href="https://openreview.net/forum?id=2JpKzlEODL">🎤 Strategy-first synthesis planning for complex natural products</a></strong></td><td>364</td><td></td></tr>
+    <tr><td><strong><a href="https://openreview.net/forum?id=2JpKzlEODL"><span class="oral_presentation">🎤 oral</span> Strategy-first synthesis planning for complex natural products</a></strong></td><td>364</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=10KgJLbJE9">Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities</a></strong></td><td>365</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=fyJcmlVID0">BindingBench: Assessing Factors Affecting the Performance of in silico Binding Affinity Prediction</a></strong></td><td>366</td><td></td></tr>
     <tr><td><strong><a href="https://openreview.net/forum?id=jPTcdJnmCX">Organizational Memory for Agent-Guided Peptide Discovery</a></strong></td><td>367</td><td></td></tr>

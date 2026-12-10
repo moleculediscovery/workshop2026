@@ -183,7 +183,13 @@ section table th { padding: .5rem .6rem; }
 	white-space: nowrap 
   }
 }
-
+.oral_presentation {
+	background: rgb(75, 197, 190);
+	color: #fff;
+	border-radius: 50%;
+	display: inline-block; 
+	padding: 5px 10px;
+}
 .posterlink {
 	white-space: nowrap
 	&:hover {
